@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oeste Life — Videojogo de mundo aberto na região Oeste de Portugal</title>
+  <meta name="description" content="Oeste Life é um videojogo independente de mundo aberto que recria a região Oeste de Portugal, a começar pela Lourinhã. Em desenvolvimento, para browser." />
+  <meta name="theme-color" content="#080908" />
+  <meta property="og:title" content="Oeste Life" />
+  <meta property="og:description" content="Um mundo. Uma região. Infinitas histórias." />
+  <meta property="og:image" content="/logo.webp" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/logo.webp" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a href="#inicio" class="nav__brand">Oeste Life</a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav id="menu" class="nav__menu">
+      <a href="#sobre">Sobre o jogo</a>
+      <a href="#mundo">O mundo</a>
+      <a href="#desenvolvimento">Desenvolvimento</a>
+      <a href="#criador">O criador</a>
+      <a href="#galeria">Galeria</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__bg" style="background-image:url('/hero-village.svg')" role="img" aria-label="Ilustração de uma vila portuguesa ao entardecer, com igreja e casas"></div>
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <img class="hero__logo" src="/logo.webp" width="650" height="640" alt="Logótipo Oeste Life, Lourinhã, Portugal" fetchpriority="high" />
+        <h1 class="hero__title">Um mundo. Uma região. Infinitas histórias.</h1>
+        <p class="hero__status"><span class="dot"></span>Em desenvolvimento · Jogo para browser</p>
+      </div>
+      <a href="#sobre" class="hero__scroll" aria-label="Ir para a secção seguinte"></a>
+      <p class="hero__note">Imagem ilustrativa. Não é uma captura do jogo.</p>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="wrap split">
+        <h2 class="h2">Sobre o jogo</h2>
+        <div class="prose">
+          <p class="lead">Oeste Life é um videojogo independente de mundo aberto, inspirado na região Oeste de Portugal.</p>
+          <p>A ambição é simples de dizer e difícil de fazer: construir um lugar que existe de verdade e deixá-lo ser explorado como um jogo. Começamos pela Lourinhã, com as suas ruas, o seu litoral e a sua paisagem rural.</p>
+          <p>Não é uma versão genérica de Portugal. É um território concreto, com a escala e o carácter de quem lá vive.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="mundo">
+      <div class="wrap">
+        <h2 class="h2 h2--big">O mundo é a região.</h2>
+        <p class="lead lead--wide">A geografia do jogo parte da geografia real. Em vez de inventar um mapa, o Oeste Life recria o que existe, começando pela Lourinhã e crescendo daí para o resto da região.</p>
+        <ul class="world">
+          <li><h3>Ruas e estradas</h3><p>Traçados verdadeiros, das avenidas às estradas de campo.</p></li>
+          <li><h3>Edifícios e localidades</h3><p>Vilas, aldeias e os edifícios que lhes dão identidade.</p></li>
+          <li><h3>Rios e ribeiras</h3><p>A água que desenha o vale e organiza a paisagem.</p></li>
+          <li><h3>Praias e litoral</h3><p>A costa atlântica como parte essencial do território.</p></li>
+          <li><h3>Campos e zonas rurais</h3><p>Terrenos agrícolas, caminhos e a vida fora das vilas.</p></li>
+          <li><h3>Pontos de interesse</h3><p>Paisagens e locais reais que merecem ser encontrados.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="desenvolvimento">
+      <div class="wrap split">
+        <h2 class="h2">Desenvolvimento</h2>
+        <div class="prose">
+          <p class="lead">O Oeste Life está em desenvolvimento.</p>
+          <p>O jogo vai ser disponibilizado inicialmente para browser, sem instalação. Ainda não há data de lançamento e não vamos anunciar uma antes de ter certezas.</p>
+          <dl class="facts">
+            <div><dt>Estado</dt><dd>Em desenvolvimento</dd></div>
+            <div><dt>Plataforma inicial</dt><dd>Browser</dd></div>
+            <div><dt>Ponto de partida</dt><dd>Lourinhã</dd></div>
+            <div><dt>Lançamento</dt><dd>Por anunciar</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="criador">
+      <div class="wrap split">
+        <h2 class="h2">O criador</h2>
+        <div class="prose">
+         <p class="lead">André Fernandes, criador independente do Oeste Life.</p>
+<p>O Oeste Life é desenvolvido por André Fernandes, com o apoio de ferramentas de inteligência artificial. Não há estúdio nem equipa por trás: é um projeto independente e pessoal sobre um lugar que importa.</p>
+      </div>
+    </section>
+
+    <section class="section" id="galeria">
+      <div class="wrap">
+        <h2 class="h2">Galeria</h2>
+        <p class="lead lead--wide">Imagens e vídeos do jogo vão aparecer aqui quando existirem.</p>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <strong>Oeste Life</strong>
+      <span>© <span id="year">2026</span> Oeste Life. Todos os direitos reservados.</span>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
